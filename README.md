@@ -168,6 +168,12 @@ The only time figure available in the handoff is the elapsed run window: **22 De
 - Check that each claimed stage is independently buildable and runnable. Only Stage 1 is claimed here.
 - The final judged run must follow the event's autonomy rules.
 
+## Human Team & Roles
+- **Muhammad Anis** (`anis123muhammad`) — Factory Lead: room setup, Stage 1 dispatch, GitHub management, usage log audit, and final submission.
+- **Larry D. Ross** (`ldr-Fulcrum`) — Technical QA & Verification: clean Docker builds, `--network none`, restart durability, §13 tamper repros, concurrency, and secrets scan.
+- **Raghvendra Dubey** (`raghvendradubey01`) — Documentation & Package Review: `README.md`, `FACTORY.md`, revision boundary tracking, and offline layout/gate review.
+- **DengYan He** (`hed1an`) — Media & Submission Deck: final PDF presentation (~5 MB) and demo video.
+
 ## Current status at documentation time
 
 - Stage 1 implementation: tested at `c453d42` according to the QA handoff.
