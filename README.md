@@ -127,9 +127,9 @@ The following results are transcribed from the team's QA handoff/report. They ar
 - **Official isolated Gate 3: NOT RUN.** The reported command, `harness run --track exposure --all --mode isolated`, exited `3` with a `ConnectTimeout` on the custom internal Docker network. The QA report attributed the environment issue to Windows-host Docker networking / an `iptables FORWARD DROP` condition. This is neither a Gate 3 PASS nor a product FAIL. Re-run on a clean Linux or WSL2 Docker host.
 - An unofficial `--mode host` run reportedly passed `8/8` on both `c453d42` and `3f2d78e`. This does **not** replace the official isolated Gate 3 run.
 - The full maximum data-envelope test (20 teams / 300 deployments / 3,000 releases / 600 advisories) was not run.
-- Submission PDF/video were not complete at the time of the QA handoff.
-
-**Overall gate position:** HOLD pending the official isolated Gate 3 run and any remaining submission requirements. Do not describe the overall submission as fully verified until the outstanding checks are completed.
+**Submission artifacts:** PDF deck (~5 MB) is ready, and the demo video is live at [https://youtu.be/IpsJvYQyhJc](https://youtu.be/IpsJvYQyhJc) (3:50, Unlisted)
+  
+**Overall gate position:** **HOLD** pending the official isolated Gate 3 run. Do not describe the overall submission as fully verified until the outstanding checks are completed.
 
 ## Revision and evidence record
 
