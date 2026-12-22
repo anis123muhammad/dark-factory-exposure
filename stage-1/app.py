@@ -473,11 +473,16 @@ ROUTE_PARAMS = {"release": 0, "advisory": 0, "exploited": 1, "scan": 1, "change"
                 "token": 0, "plan": 0}
 
 
+ROUTE_CALLER = {"release": "feed", "advisory": "feed", "exploited": "feed",
+                "scan": "scanner", "change": "ops", "token": "ops", "plan": "ops"}
+
+
 def replay(lines, strict):
     if not isinstance(lines, list) or not lines:
         raise V("bad log")
     first = lines[0]
-    if not isinstance(first, dict) or first.get("type") != "reset":
+    if not isinstance(first, dict) or first.get("type") != "reset" \
+            or set(first) != {"type", "body"}:
         raise V("bad log")
     validate_reset(first.get("body"))
     S = State(first["body"])
@@ -490,8 +495,8 @@ def replay(lines, strict):
                 or not all(is_str(x) for x in p) or not is_str(l.get("caller")) \
                 or not is_str(l.get("key")):
             raise V("bad log")
-        c = l["caller"]
-        if c not in ("feed", "scanner", "ops") and not (c.startswith("team:") and c[5:] in S.teams):
+        if set(l) != {"type", "caller", "route", "params", "key", "body", "status"} \
+                or l["caller"] != ROUTE_CALLER[r]:
             raise V("bad log")
         if r in ("exploited",) and p[0] not in S.advs:
             raise V("bad log")
