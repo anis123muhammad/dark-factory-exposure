@@ -226,3 +226,12 @@ For the usage parser gap, preserve the original JSONL logs, validate the expecte
 - Never substitute host-mode success for isolated-mode verification.
 - Never invent model, token, cost, or active-work-time metrics.
 - Preserve raw room, harness, Docker, and secrets-scan evidence with the final submission.
+
+## 13. Autonomy & Prior Submission Disclosure
+
+*Human-input sequence (room.json):* 11:48:42 UTC pre-dispatch roster check; 11:49:59 UTC Stage 1 dispatch (1d4100a built 11:53:57 UTC); 12:32:53 UTC follow-up asking the Coordinator to have Reviewer and Builder exchange @handle replies in the room (Gate 2); 12:33–12:43 UTC two unrewritten §13 repair commits (d8192ba, c453d42) and two approved "Permission needed" prompts from Independent Reviewer (12:36:45 and 12:41:46 UTC).
+
+We recognise the post-dispatch follow-up and permission approvals are human input beyond the single dispatch and may affect autonomy scoring. An eligibility ruling was requested from the organizers before submission; no reply arrived before the deadline, so the full sequence is disclosed here transparently.
+
+*Prior Dossier submission:* An earlier Dark Factory Dossier (Stage 1) submission was created separately in its own repository. This Exposure Stage 1 submission uses a fresh repository, room, and evidence chain, with no Dossier code or evidence reused.
+
