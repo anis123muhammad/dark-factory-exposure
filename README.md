@@ -167,7 +167,8 @@ The only time figure available in the handoff is the elapsed run window: **22 De
 - Preserve `room.json`, `usage.json`, mandates, and the complete Stage 1 folder in the result repository.
 - Check that each claimed stage is independently buildable and runnable. Only Stage 1 is claimed here.
 - The final judged run must follow the event's autonomy rules.
-- **Disclosure:** See [Autonomy & Prior Submission Disclosure in `FACTORY.md`](FACTORY.md#autonomy--prior-submission-disclosure) for the full `room.json` human-input sequence and separate disclosure of the earlier Dossier submission.
+- **Disclosure:** See [Autonomy & Prior Submission Disclosure in `FACTORY.md`](FACTORY.md#13-autonomy--prior-submission-disclosure) for the full `room.json` human-input sequence and separate disclosure of the earlier Dossier submission.
+
 
 
 ## Human Team & Roles
