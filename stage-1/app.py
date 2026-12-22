@@ -490,6 +490,9 @@ def replay(lines, strict):
                 or not all(is_str(x) for x in p) or not is_str(l.get("caller")) \
                 or not is_str(l.get("key")):
             raise V("bad log")
+        c = l["caller"]
+        if c not in ("feed", "scanner", "ops") and not (c.startswith("team:") and c[5:] in S.teams):
+            raise V("bad log")
         if r in ("exploited",) and p[0] not in S.advs:
             raise V("bad log")
         if r in ("scan", "change") and p[0] not in S.deps:
