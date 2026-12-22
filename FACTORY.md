@@ -60,7 +60,10 @@ The packaging/documentation commit is separate:
 - The handoff reports `git diff c453d42..3f2d78e -- stage-1/` as empty. Therefore the Stage 1 folder was unchanged between the tested implementation and the packaging commit.
 - `4247943`: later telemetry cleanup; removes the incorrect Dec 20 `gpt-5.6-luna` entry from `usage.json`.
 
-The `main` branch head observed after that cleanup was `4247943`.
+- `cd8d4f9`: documentation revision referenced in the demo video description.
+- `71cfce2`: `main` head prior to this status update (after adding Section 13 disclosure, README link, and team roles).
+
+The `main` branch head prior to this status update is `71cfce2` (following telemetry cleanup `4247943` and video-referenced docs commit `cd8d4f9`).
 
 **Reproducibility rule:** cite `c453d42` when referring to the tested Stage 1 implementation; cite `3f2d78e` when referring to the packaged documentation/factory snapshot; cite `4247943` only for the subsequent telemetry cleanup. Do not call these one interchangeable “tested commit.”
 
@@ -138,7 +141,7 @@ Do not claim capacity or performance at this maximum envelope without a complete
 
 ### 7.4 Presentation artifacts
 
-The submission PDF/video were reported as incomplete at the time of the QA handoff. Confirm their completion separately before final submission.
+PDF deck (~5 MB) is ready, and the demo video is live at `https://youtu.be/IpsJvYQyhJc` (3:50, Unlisted).
 
 ## 8. Usage telemetry and accounting gap
 
@@ -209,19 +212,21 @@ For the usage parser gap, preserve the original JSONL logs, validate the expecte
 | Stage 1 unchanged in packaging commit `3f2d78e` | Reported empty Stage 1 diff |
 | Packaging / documentation commit `3f2d78e` | Recorded |
 | Telemetry cleanup `4247943` | Recorded |
+| Video-referenced docs commit `cd8d4f9` | Recorded (referenced in demo video description) |
+| `main` head `71cfce2` (prior to this update) | Recorded (Section 13 disclosure + README link + team roles) |
 | Gates 1 and 2, mandate portion of Gate 4 | Reported PASS on packaged revision |
 | Official isolated Gate 3 | **NOT RUN** |
 | Maximum data-envelope test | **NOT RUN** |
 | Secrets scan | QA-reported PASS; preserve/re-run evidence at final SHA |
 | Usage tokens / cost | Unavailable; parser returned zero sessions |
-| Presentation PDF/video | Incomplete at time of handoff |
+| Presentation PDF/video | PDF (~5 MB) ready; video live (`https://youtu.be/IpsJvYQyhJc`, 3:50, Unlisted) |
 
 **Overall status: HOLD.** The Stage 1 implementation has reported passing evidence, but the official isolated Gate 3 run and remaining submission items must be completed before claiming full readiness.
 
 ## 12. Evidence discipline
 
 - Attribute QA results to Larry's report unless the raw output is available and independently checked.
-- Keep `c453d42`, `3f2d78e`, and `4247943` distinct.
+- Keep c453d42, 3f2d78e, 4247943, cd8d4f9, and 71cfce2 distinct.
 - Distinguish a failed test assertion from an infrastructure/connectivity failure.
 - Never substitute host-mode success for isolated-mode verification.
 - Never invent model, token, cost, or active-work-time metrics.
